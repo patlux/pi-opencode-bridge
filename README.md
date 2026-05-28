@@ -19,7 +19,7 @@ It reads:
 ## Install
 
 ```sh
-pi install npm:pi-opencode-bridge
+pi install npm:@patlux/pi-opencode-bridge
 ```
 
 Or use a local checkout:

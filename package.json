@@ -1,5 +1,5 @@
 {
-  "name": "pi-opencode-bridge",
+  "name": "@patlux/pi-opencode-bridge",
   "version": "0.1.0",
   "description": "Load OpenCode prompts, skills, themes, and instructions in pi.",
   "type": "module",
