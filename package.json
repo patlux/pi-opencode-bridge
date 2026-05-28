@@ -1,0 +1,42 @@
+{
+  "name": "pi-opencode-bridge",
+  "version": "0.1.0",
+  "description": "Load OpenCode prompts, skills, themes, and instructions in pi.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "opencode",
+    "coding-agent"
+  ],
+  "license": "MIT",
+  "author": "patwoz",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/patlux/pi-opencode-bridge.git"
+  },
+  "homepage": "https://github.com/patlux/pi-opencode-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/patlux/pi-opencode-bridge/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/opencode-bridge.js"
+    ]
+  },
+  "scripts": {
+    "test": "node --check extensions/opencode-bridge.js",
+    "pack:dry-run": "npm pack --dry-run"
+  }
+}
